@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #030303;
+  --color-glass-5: rgba(255, 255, 255, 0.05);
+  --color-glass-8: rgba(255, 255, 255, 0.08);
+  --color-glass-12: rgba(255, 255, 255, 0.12);
+
+  --color-accent-cyan: #6EE7FF;
+  --color-accent-blue: #7DD3FC;
+  --color-accent-violet: #A78BFA;
+
+  --font-sans: "Space Grotesk", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+  --shadow-glass-cyan: 0 8px 32px 0 rgba(110, 231, 255, 0.08), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  --shadow-glass-violet: 0 8px 32px 0 rgba(167, 139, 250, 0.08), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  --shadow-glow-cyan: 0 0 25px rgba(110, 231, 255, 0.25);
+  --shadow-glow-violet: 0 0 25px rgba(167, 139, 250, 0.25);
+
+  --animate-spin-slow: spin 24s linear infinite;
+  --animate-pulse-slow: pulse 12s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+  }
+}
+
+@utility glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+@utility glass-panel-premium {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(45px);
+  -webkit-backdrop-filter: blur(45px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 20px 50px -10px rgba(110, 231, 255, 0.06), 0 10px 40px -10px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+@utility tech-grid {
+  background-size: 50px 50px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+}
+
+@utility glow-spotlight {
+  background: radial-gradient(circle 800px at var(--x, 0px) var(--y, 0px), rgba(110, 231, 255, 0.045), transparent 80%);
+}
+
+@utility glow-spotlight-violet {
+  background: radial-gradient(circle 600px at var(--x, 0px) var(--y, 0px), rgba(167, 139, 250, 0.045), transparent 80%);
+}
+
+@utility text-accent-gradient {
+  background-clip: text;
+  color: transparent;
+  background-image: linear-gradient(to right, #6EE7FF, #7DD3FC, #A78BFA);
+}
+
+@utility btn-glass-premium {
+  position: relative;
+  overflow: hidden;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(255, 255, 255, 0.12);
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-radius: 9999px;
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.825rem;
+  line-height: 1.25rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  transition-duration: 350ms;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background-image: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.12), transparent);
+    transition-property: transform;
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+    transition-duration: 800ms;
+  }
+
+  &:hover::after {
+    transform: translateX(100%);
+  }
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: rgba(110, 231, 255, 0.45);
+    box-shadow: 0 10px 25px -5px rgba(110, 231, 255, 0.2), 0 0 20px rgba(110, 231, 255, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    transform: translateY(-4px) scale(1.02);
+  }
+
+  &:active {
+    transform: translateY(-1px) scale(0.99);
+  }
+}
+
+/* Custom Base Layer overrides */
+body {
+  background-color: #030303;
+  color: #f3f4f6;
+  font-family: "Space Grotesk", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body ::selection {
+  background-color: rgba(110, 231, 255, 0.2);
+  color: #ffffff;
+}
+
+/* Hide native cursor on desktop to support our custom trail cursor */
+@media (min-width: 1024px) {
+  body, a, button, input, textarea, select {
+    cursor: auto !important;
+  }
+}
+canvas {
+  mix-blend-mode: screen;
+}
+canvas {
+  mix-blend-mode: screen;
+  filter: blur(2px);
+}
