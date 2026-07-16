@@ -5,12 +5,12 @@ import { ExternalLink, Github, FolderGit2, ArrowUpRight } from 'lucide-react';
 const projectsData = [
   {
     title: 'KalaSetu',
-    tagline: 'Cultural Heritage E-Commerce Platform',
+    tagline: 'Curated Luxury Art Marketplace',
     description: 'Full-featured marketplace connecting artisans with global buyers. Features product catalogs, real-time chat, seller dashboards, and responsive UI to preserve Indian art and handicrafts.',
     tech: ['React', 'Node.js', 'MongoDB', 'Express', 'Tailwind CSS'],
-    github: 'https://github.com/mayankrajput',
-    demo: '#',
-    image: 'https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?auto=format&fit=crop&w=600&q=80',
+    github: 'https://github.com/sumay1913/kalasetu-marketplace',
+    demo: 'https://kalasetu-marketplace.vercel.app/',
+    image: 'https://chatgpt.com/s/m_6a58a1d26308819190b4aebeae26bd0c',
     featured: true,
   },
   {
