@@ -2,8 +2,8 @@ import React, { useRef } from 'react';
 import { motion } from 'framer-motion';
 import { ExternalLink, Github, FolderGit2, ArrowUpRight } from 'lucide-react';
 import kalasetuImg from "../assets/kalasetu.png.png";
-import realEstateImg from "../assets/real-estate.png.png.png";
-import chatbotImg from "../assets/chatbot.png";
+import realEstateImg from "../assets/real-estate.png.png";
+import chatbotImg from "../assets/chatbot.png.png";
 
 const projectsData = [
   {
