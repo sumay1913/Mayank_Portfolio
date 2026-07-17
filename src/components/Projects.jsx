@@ -1,6 +1,9 @@
 import React, { useRef } from 'react';
 import { motion } from 'framer-motion';
 import { ExternalLink, Github, FolderGit2, ArrowUpRight } from 'lucide-react';
+import kalasetuImg from "../assets/kalasetu.png.png";
+import realEstateImg from "../assets/real-estate.png.png.png";
+import chatbotImg from "../assets/chatbot.png";
 
 const projectsData = [
   {
@@ -10,28 +13,36 @@ const projectsData = [
     tech: ['React', 'Node.js', 'MongoDB', 'Express', 'Tailwind CSS'],
     github: 'https://github.com/sumay1913/kalasetu-marketplace',
     demo: 'https://kalasetu-marketplace.vercel.app/',
-    image: 'https://chatgpt.com/s/m_6a58a1d26308819190b4aebeae26bd0c',
+    image: kalasetuImg,
     featured: true,
   },
   {
-    title: 'AI Resume Analyzer',
-    tagline: 'Smart Resume Analysis & Job-Match Engine',
+    title: 'Luxury Living',
+    tagline: 'Your Gateway to Premium Properties',
     description: 'AI-powered parsing engine that evaluates resumes against job descriptions, extracts structured data, generates keyword analysis, and provides personalized improvement suggestions.',
-    tech: ['Python', 'NLP', 'React', 'Flask', 'AI/ML'],
-    github: 'https://github.com/mayankrajput',
-    demo: '#',
-    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80',
-    featured: true,
+    tech: [
+  "React",
+  "Node.js",
+  "Express.js",
+  "MongoDB",
+  "Tailwind CSS",
+  "JWT",
+  "Cloudinary"
+],
+    github: 'https://github.com/sumay1913/luxury-real-estate-frontend',
+    demo: 'https://luxury-real-estate-frontend.vercel.app/',
+   image: realEstateImg,
+     featured: true,
   },
   {
-    title: 'Smart Interview Coach',
-    tagline: 'AI-Powered Interview Preparation Tool',
+    title: 'GL Bajaj Support Assistant',
+    tagline: 'AI-Powered College Support Chatbot',
     description: 'Interactive platform for mock interviews with AI-generated questions, real-time feedback on responses, speech analysis via WebRTC, and personalized improvement roadmaps.',
-    tech: ['React', 'OpenAI API', 'Node.js', 'WebRTC'],
-    github: 'https://github.com/mayankrajput',
-    demo: '#',
-    image: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=600&q=80',
-    featured: false,
+    tech: ['Botpress', 'AI', 'JavaScript', 'Web Chat'],
+    github: 'https://github.com/sumay1913',
+    demo: 'https://cdn.botpress.cloud/webchat/v3.6/shareable.html?configUrl=https://files.bpcontent.cloud/2026/04/09/18/20260409180114-KATBMR9N.json',
+  image: chatbotImg,
+      featured: false,
   },
   {
     title: 'Code Review Assistant',
